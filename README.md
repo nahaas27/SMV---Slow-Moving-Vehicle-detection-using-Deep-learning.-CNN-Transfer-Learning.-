@@ -1,0 +1,2 @@
+# SMV---Slow-Moving-Vehicle-detection-using-Deep-learning.-CNN-Transfer-Learning.-
+This project focuses on detecting Slow-Moving Vehicles (SMVs) such as auto-rickshaws and tractors from road images using Convolutional Neural Networks (CNN) and Transfer Learning (ResNet18). The objective is to support Intelligent Transportation Systems (ITS) by enabling automated identification of vehicles that may cause congestion or safety risks
